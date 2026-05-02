@@ -1,0 +1,11 @@
+{
+     "name": "Aiotize Docs",
+     "logo": "/logo.png",
+     "primaryColor": "#0f172a",
+     "navigation": [
+       {
+         "group": "Getting Started",
+         "pages": ["index"]
+       }
+     ]
+   }
